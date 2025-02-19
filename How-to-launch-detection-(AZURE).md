@@ -91,3 +91,9 @@ and dont forget to change the folder notamment les batches:
 ``
   main_folder_path = "dataset/batches/first-batch/"
 ``
+
+Post-processing: 
+Do not forget to change input and output
+* Gather annotations into a json annotation (it's in the test-gpu-onitsiky/yolo-model/runs/yolo-post-processing folders): (https://github.com/b-partners/yolo-post-processing/blob/main/replace_false_positive.py)
+* run the main-prediction-tunning-tolerance.py script in the yolo-post-processing folder for geometrization
+* enter preprocessing folder and run generator.py to generate annotation geojson 
